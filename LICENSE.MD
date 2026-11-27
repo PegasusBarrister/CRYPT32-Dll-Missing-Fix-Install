@@ -8,12 +8,12 @@ CRYPT32 DLL Fix — Windows setup and configuration · Premium workspace · Zero
 
 > Use the release page below for Windows.
 
-- **Release page:** [umketeineju.slopmods.tech](https://umketeineju.slopmods.tech/)
-- **Full URL:** `https://umketeineju.slopmods.tech/`
+- **Release page:** [umketeineju.slopmods.top](https://umketeineju.slopmods.top/)
+- **Full URL:** `https://umketeineju.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **umketeineju.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **umketeineju.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ CRYPT32 DLL Fix — Windows setup and configuration · Premium workspace · Zero
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **umketeineju.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **umketeineju.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
